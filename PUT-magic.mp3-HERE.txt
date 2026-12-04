@@ -1,0 +1,1 @@
+Save your song in this folder as magic.mp3 (exact name), next to index.html. See README.txt.

@@ -1,0 +1,1 @@
+Put your photos here (1.jpg, 2.jpg, ...). Then list them in index.html under PHOTOS. See README.txt.
